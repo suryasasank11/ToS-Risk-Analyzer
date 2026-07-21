@@ -1,0 +1,22 @@
+NOTEPAD LOCAL — TERMS OF SERVICE
+Last updated: March 2026
+
+1. THE SERVICE
+NotePad Local is an offline text editor. The Service runs entirely on your device.
+
+2. INFORMATION WE COLLECT
+We do not collect, store, or transmit any personal information. Your notes never
+leave your device. We have no servers and no analytics.
+
+3. YOUR CONTENT
+Your notes belong to you. We claim no license or ownership over anything you write.
+
+4. TERMINATION
+You may stop using the Service at any time by deleting the application.
+
+5. LIMITATION OF LIABILITY
+To the maximum extent permitted by law, our total liability shall not exceed the
+amount you paid for the Service.
+
+6. GOVERNING LAW
+These terms are governed by the laws of the State of Washington.

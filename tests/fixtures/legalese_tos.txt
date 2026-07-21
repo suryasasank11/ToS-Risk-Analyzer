@@ -1,0 +1,42 @@
+DATASTREAM ANALYTICS PLATFORM — MASTER SUBSCRIBER AGREEMENT
+Effective: February 2026
+
+ARTICLE I — GRANT AND SCOPE
+1.1 Subject to the terms hereof, Provider grants Subscriber a non-exclusive,
+non-transferable, revocable license to access the Platform solely for internal
+business purposes during the Subscription Term.
+
+ARTICLE II — SUBSCRIBER DATA
+2.1 Subscriber hereby grants Provider a perpetual, irrevocable, worldwide,
+royalty-free license to use, reproduce, and create derivative works from
+Subscriber Data for the purposes of developing, training, and improving
+Provider's models, products, and services, including after termination hereof.
+2.2 Provider may disclose Subscriber Data to its affiliates, subprocessors, and
+commercial partners without prior notice to Subscriber.
+2.3 Provider collects account credentials, IP addresses, telemetry, query logs,
+and device fingerprints in the course of providing the Platform.
+
+ARTICLE III — TERM AND RENEWAL
+3.1 This Agreement shall automatically renew for successive twelve (12) month
+periods at Provider's then-prevailing rates unless Subscriber delivers written
+notice of non-renewal not less than ninety (90) days prior to the expiration of
+the then-current term.
+
+ARTICLE IV — MODIFICATIONS
+4.1 Provider reserves the unilateral right to amend any provision hereof upon
+posting; continued access shall constitute conclusive acceptance thereof.
+
+ARTICLE V — DISPUTE RESOLUTION
+5.1 Any controversy or claim arising out of or relating to this Agreement shall
+be settled by final and binding arbitration administered under the Commercial
+Rules of the American Arbitration Association in New Castle County, Delaware.
+5.2 THE PARTIES HEREBY IRREVOCABLY WAIVE ANY RIGHT TO TRIAL BY JURY AND ANY
+RIGHT TO PARTICIPATE IN A CLASS, COLLECTIVE, OR REPRESENTATIVE PROCEEDING.
+
+ARTICLE VI — LIMITATION OF LIABILITY
+6.1 IN NO EVENT SHALL PROVIDER'S AGGREGATE LIABILITY EXCEED THE FEES PAID BY
+SUBSCRIBER IN THE THREE (3) MONTHS PRECEDING THE EVENT GIVING RISE TO SUCH CLAIM.
+
+ARTICLE VII — GOVERNING LAW
+7.1 This Agreement shall be governed by the laws of the State of Delaware without
+regard to its conflict of laws principles.

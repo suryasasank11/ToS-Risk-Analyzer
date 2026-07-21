@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tos-risk-analyzer"
+version = "0.1.0"
+description = "Schema-guaranteed risk extraction from Terms-of-Service / privacy-policy text"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.7",
+    "anthropic>=0.40",
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,17 @@
+# --- Core: schema + validation (our source of truth for data shape) ---
+pydantic>=2.7
+
+# --- LLM provider (structured outputs live in the Claude SDK) ---
+# Use the latest SDK: structured outputs via output_config.format need a recent version.
+#   pip install -U anthropic
+anthropic>=0.40
+
+# --- API layer (added in Phase 6) ---
+fastapi>=0.110
+uvicorn[standard]>=0.29
+
+# --- Config: loads ANTHROPIC_API_KEY from .env ---
+python-dotenv>=1.0
+
+# --- Tests (added in Phase 7) ---
+pytest>=8.0
