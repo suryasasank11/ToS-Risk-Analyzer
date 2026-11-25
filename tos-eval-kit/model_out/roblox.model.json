@@ -1,0 +1,124 @@
+{
+  "service_name": "Roblox",
+  "overall_risk": "high",
+  "summary": "Roblox's Terms of Use are extensive and contain several high-risk provisions for US users. Most notably, US users are subject to binding individual arbitration and must waive their right to participate in class-action lawsuits. Roblox grants itself a broad, perpetual, royalty-free license to use any content you create or upload — including for AI/machine learning training. Robux (virtual currency) are non-refundable, have no real-world cash value for most users, and can be revoked at any time. Roblox can unilaterally change, suspend, or terminate your account or the services at any time. Your aggregate damages against Roblox are capped at $1,000. Creators grant Roblox sweeping rights over their content that survive account termination. EEA and UK users have stronger protections including a 14-day withdrawal right and inapplicability of the arbitration clause.",
+  "clauses": [
+    {
+      "type": "arbitration",
+      "risk_level": "high",
+      "plain_english_summary": "US users cannot sue Roblox in court; all disputes must go through binding individual arbitration, eliminating your right to a jury trial or judge.",
+      "quote": "USER AND ROBLOX AGREE THAT ANY DISPUTE THAT CANNOT BE RESOLVED THROUGH MIDR, WILL BE RESOLVED BY BINDING, INDIVIDUAL ARBITRATION AS SET FORTH HEREIN, RATHER THAN IN COURT."
+    },
+    {
+      "type": "class_action_waiver",
+      "risk_level": "high",
+      "plain_english_summary": "You give up the right to join or lead a class action lawsuit against Roblox, meaning you cannot pool resources with other users to sue collectively.",
+      "quote": "YOU ACKNOWLEDGE AND AGREE THAT YOU ARE GIVING UP THE RIGHT TO FILE A LAWSUIT IN COURT BEFORE A JUDGE OR JURY, INCLUDING IN A CLASS ACTION, FOR ANY DISPUTES SUBJECT TO THE ARBITRATION PROVISION BELOW."
+    },
+    {
+      "type": "content_license",
+      "risk_level": "high",
+      "plain_english_summary": "Any content you publish on Roblox — including UGC — gives Roblox a permanent, global, royalty-free license to use it in any way, including to train AI models, even after you delete your account.",
+      "quote": "you grant Roblox a nonexclusive, royalty-free, perpetual, irrevocable, and fully sublicensable right to host, use, copy, reproduce, modify, adapt, publish, translate, run, create derivative works of, distribute, communicate to the public, and publicly perform or display"
+    },
+    {
+      "type": "content_license",
+      "risk_level": "high",
+      "plain_english_summary": "Creators grant Roblox an extremely broad license to their UGC, including the right to use it for AI training and marketing, and this license survives account termination.",
+      "quote": "Creator grants Roblox a perpetual, worldwide, non-exclusive, royalty-free right and license (with the right to sublicense to any person or entity, including without limitation other Users and Creators) to host, store, transfer, translate, run, localize, publish"
+    },
+    {
+      "type": "termination",
+      "risk_level": "high",
+      "plain_english_summary": "Roblox can suspend or terminate your account at any time, in its sole discretion, and can also wipe out your Robux balance and virtual items without refund.",
+      "quote": "Roblox reserves the right, in its sole discretion, to terminate or suspend (i) your Account and (ii) your right to use and access the Roblox Services, including by suspending or terminating any alternate account(s) you create or have created."
+    },
+    {
+      "type": "other",
+      "risk_level": "high",
+      "plain_english_summary": "Robux cannot be refunded and have no real-world cash value; Roblox can also change or revoke them at any time without paying you anything.",
+      "quote": "Roblox has and retains all rights in and to Robux. This includes the right to modify, revoke, or terminate your license to use Robux without notice, payment, or liability to you."
+    },
+    {
+      "type": "auto_renewal",
+      "risk_level": "medium",
+      "plain_english_summary": "UGC subscriptions automatically renew and charge your payment method until you cancel; all purchases are final and non-refundable.",
+      "quote": "When you purchase a UGC Subscription, you agree that your subscription will automatically renew and that Roblox, through its payment provider, is authorized to charge your payment method accordingly until you cancel the UGC Subscription."
+    },
+    {
+      "type": "liability",
+      "risk_level": "medium",
+      "plain_english_summary": "Even if Roblox harms you financially or otherwise, the most you can recover is $1,000 total, regardless of how large your actual losses are.",
+      "quote": "USER AGREES THAT THE AGGREGATE LIABILITY OF ROBLOX AND THE AFFILIATED PARTIES TO USER FOR ALL CLAIMS ARISING OUT OF OR RELATING TO THE USE OF OR ANY INABILITY TO USE ANY PART OF THE SERVICES OR OTHERWISE UNDER THE ROBLOX TERMS, WHETHER IN CONTRACT, TORT, OR OTHERWISE, IS LIMITED TO $1,000 USD"
+    },
+    {
+      "type": "other",
+      "risk_level": "medium",
+      "plain_english_summary": "Roblox can make non-material changes to its terms at any time, effective immediately and without notifying you, simply by updating the 'Last Updated' date.",
+      "quote": "non-material changes, feature updates, or modifications made for legal reasons (as determined by Roblox) will be deemed to be effective immediately and without notice."
+    },
+    {
+      "type": "governing_law",
+      "risk_level": "low",
+      "plain_english_summary": "California law governs all disputes, and any court cases must be filed in San Mateo County, California, which could be inconvenient for users outside California.",
+      "quote": "the Roblox Terms are governed by the laws of the State of California without regard to conflict of law principles."
+    },
+    {
+      "type": "data_collection",
+      "risk_level": "medium",
+      "plain_english_summary": "If you use camera or facial features (like age verification or animation capture), Roblox collects and processes your biometric data, including facial geometry.",
+      "quote": "The Facial Media Capture Privacy Notice applies to any User who uses additional features on Roblox that require the use of one's camera or the uploading of files that contain an individual's facial geometry (including age verification)"
+    }
+  ],
+  "data_shared": [
+    "username",
+    "date of birth",
+    "email address",
+    "phone number",
+    "government-issued photo identification",
+    "payment method information",
+    "biometric data (facial geometry)",
+    "voice chat audio",
+    "interaction data",
+    "AI prompt inputs and outputs",
+    "Experience performance data"
+  ],
+  "red_flags": [
+    {
+      "issue": "Mandatory binding arbitration (US users)",
+      "severity": "high",
+      "justification": "US users are required to resolve all disputes through private binding arbitration rather than court. There is no judge or jury, court oversight is minimal, and the arbitration is confidential. This significantly limits your ability to hold Roblox publicly accountable."
+    },
+    {
+      "issue": "Class action waiver (US users)",
+      "severity": "high",
+      "justification": "US users explicitly waive the right to participate in class action lawsuits. This is especially impactful on a platform with many young users, as individual claims may be too small to pursue alone but would be viable as a class action."
+    },
+    {
+      "issue": "Perpetual, irrevocable content license including AI training",
+      "severity": "high",
+      "justification": "Any content you publish grants Roblox a permanent, royalty-free license to use it for any business purpose, including training AI/machine learning models. This survives account deletion and cannot be revoked, meaning Roblox can profit from your creative work indefinitely."
+    },
+    {
+      "issue": "Robux are non-refundable and can be revoked without compensation",
+      "severity": "high",
+      "justification": "Robux have no guaranteed cash value and Roblox can modify, revoke, or terminate your license to use them at any time without notice or payment. Users — including minors — who spend real money on Robux have no recourse if Roblox changes or discontinues them."
+    },
+    {
+      "issue": "Account and virtual item termination at Roblox's sole discretion",
+      "severity": "high",
+      "justification": "Roblox can terminate your account and all associated virtual items and Robux at any time for any reason it deems appropriate, with no obligation to refund purchases. This means real money spent on the platform can be lost entirely."
+    },
+    {
+      "issue": "$1,000 damages cap",
+      "severity": "medium",
+      "justification": "Even in cases of significant financial harm caused by Roblox (e.g., large Robux purchases, creator earnings), your total recoverable damages are capped at $1,000, which may be far below your actual losses."
+    },
+    {
+      "issue": "Biometric data collection (facial geometry)",
+      "severity": "high",
+      "justification": "Roblox collects biometric data including facial geometry for age verification and animation features. Biometric data is highly sensitive and its misuse or breach can have irreversible consequences, particularly for minors who make up a large portion of the user base."
+    }
+  ],
+  "disclaimer": "Not legal advice"
+}

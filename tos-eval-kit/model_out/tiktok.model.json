@@ -1,0 +1,113 @@
+{
+  "service_name": "TikTok (TikTok USDS Joint Venture LLC)",
+  "overall_risk": "high",
+  "summary": "These are TikTok's US Terms of Service. Key concerns include a very broad, irrevocable, worldwide content license that covers using your videos and other content to train AI models; your name and profile image can be used in ads without compensation; you have only one year to bring any legal claim against TikTok; TikTok can change the terms unilaterally; and TikTok can ban or restrict your account at its sole discretion with no prior notice. Liability is capped at just $100 if you haven't paid TikTok anything. California law and courts govern all disputes.",
+  "clauses": [
+    {
+      "type": "content_license",
+      "risk_level": "high",
+      "plain_english_summary": "When you post anything on TikTok, you grant TikTok a permanent, worldwide, irrevocable, royalty-free license to use, copy, adapt, and distribute your content — including to train AI models — and this license survives account deletion.",
+      "quote": "developing new technologies (including training, testing, and improving our machine learning models and algorithms) and services for TikTok USDS Joint Venture and our service providers and business partners"
+    },
+    {
+      "type": "content_license",
+      "risk_level": "high",
+      "plain_english_summary": "Other users of TikTok also receive a permanent, irrevocable worldwide license to use, copy, adapt, and redistribute your content, meaning once posted, you cannot fully take it back.",
+      "quote": "you also grant to each user of the Platform a non-exclusive, royalty-free, perpetual and irrevocable, worldwide license to use Your Content"
+    },
+    {
+      "type": "data_sharing",
+      "risk_level": "high",
+      "plain_english_summary": "TikTok can use your name, profile picture, and username in ads and sponsored content you interact with, without paying you anything for this commercial use of your identity.",
+      "quote": "you give us permission to use your name, profile image and username, in connection with ads, sponsored gifts, offers, and other branded or sponsored content that you interact with, without any compensation to you"
+    },
+    {
+      "type": "other",
+      "risk_level": "high",
+      "plain_english_summary": "You only have one year from the date of any incident to file a legal claim against TikTok. After that deadline your right to sue is permanently and forever extinguished.",
+      "quote": "YOU MUST INITIATE ANY PROCEEDING OR ACTION WITHIN ONE (1) YEAR OF THE DATE OF THE OCCURRENCE OF THE EVENT OR FACTS GIVING RISE TO A DISPUTE THAT IS ARISING OUT OF OR RELATED TO THESE TERMS OR THE PLATFORM"
+    },
+    {
+      "type": "termination",
+      "risk_level": "medium",
+      "plain_english_summary": "TikTok can ban or restrict your account at any time, without any advance notice, purely at its own discretion, for reasons including things it merely suspects.",
+      "quote": "We reserve the right, at any time and without prior notice, to ban or suspend your account, or restrict your access to features of the Platform, at our sole discretion"
+    },
+    {
+      "type": "liability",
+      "risk_level": "medium",
+      "plain_english_summary": "If TikTok causes you harm, the most you can recover is $100 or whatever you paid TikTok in the past year — whichever is greater — even if your actual losses are far higher.",
+      "quote": "the maximum aggregate liability of TikTok USDS Joint Venture and our affiliates, service providers and business partners, including TT Commerce & Global Services, and its affiliates, and each of our respective officers, directors, employees, agents, and advisors, arising out of or relating to these Terms or your use of the Platform shall, under no circumstance, exceed the greater of $100 or the amount you have paid us in the past 12 months"
+    },
+    {
+      "type": "other",
+      "risk_level": "medium",
+      "plain_english_summary": "TikTok can update these Terms at any time; continuing to use the platform after changes take effect automatically binds you to the new terms whether or not you actually read them.",
+      "quote": "If you continue to use the Platform after any updated Terms are in effect, you agree to be bound by the updated Terms"
+    },
+    {
+      "type": "governing_law",
+      "risk_level": "low",
+      "plain_english_summary": "All disputes must be resolved under California law, in California courts, regardless of where you live.",
+      "quote": "Any claim, cause of action or dispute, arising out of or relating to these Terms or the Platform shall also be resolved exclusively in the U.S. District Court for the Central District of California or the Superior Court of the State of California, County of Los Angeles"
+    },
+    {
+      "type": "other",
+      "risk_level": "medium",
+      "plain_english_summary": "Before you can file any lawsuit against TikTok, you must complete a mandatory informal resolution process lasting at least 60–90 days, delaying access to courts.",
+      "quote": "Engaging in this informal dispute resolution process is a requirement that must be completed before filing any legal action"
+    },
+    {
+      "type": "other",
+      "risk_level": "low",
+      "plain_english_summary": "TikTok can freely transfer these Terms to another company in a sale or merger without telling you, but you cannot transfer your rights to anyone else.",
+      "quote": "Our rights and obligations under these Terms are freely assignable by us without any requirement to notify you or any third party, in connection with a merger, acquisition, sale or disposition of assets"
+    }
+  ],
+  "data_shared": [
+    "name",
+    "profile image",
+    "username",
+    "interests and activity on the Platform",
+    "device settings",
+    "account settings",
+    "language preference",
+    "content you create or upload",
+    "messages",
+    "AI inputs (prompts, questions, files)",
+    "AI outputs"
+  ],
+  "red_flags": [
+    {
+      "issue": "Irrevocable AI training license on all your content",
+      "severity": "high",
+      "justification": "TikTok's license to your content explicitly includes training its machine learning models and algorithms. The license is irrevocable and survives account deletion, meaning anything you have posted may permanently remain part of TikTok's AI training data even after you leave the platform."
+    },
+    {
+      "issue": "Your likeness used in ads without compensation",
+      "severity": "high",
+      "justification": "TikTok can use your name, profile picture, and username to promote ads and branded content you have interacted with, with zero payment to you. This is a significant commercial use of your personal identity granted automatically by accepting the terms."
+    },
+    {
+      "issue": "One-year statute of limitations to sue TikTok",
+      "severity": "high",
+      "justification": "The terms impose a contractual one-year deadline to initiate any legal action against TikTok. Standard statutes of limitations for consumer claims are typically 2–4 years or more; this shortening can cause users to unknowingly and permanently lose the right to pursue legitimate legal claims."
+    },
+    {
+      "issue": "Liability capped at $100",
+      "severity": "high",
+      "justification": "Even if TikTok's actions cause you significant financial or personal harm, your maximum recovery is capped at $100 or what you paid TikTok in the last 12 months. For a free-tier user this effectively means TikTok faces no meaningful financial accountability for harms it causes."
+    },
+    {
+      "issue": "Account termination at TikTok's sole discretion with no prior notice",
+      "severity": "medium",
+      "justification": "TikTok can ban or restrict your account instantly and without warning based purely on its own judgment. Users who rely on TikTok for income — creators and businesses — have no guaranteed notice period or opportunity to respond before losing access."
+    },
+    {
+      "issue": "Mandatory pre-litigation dispute process",
+      "severity": "medium",
+      "justification": "Before filing any lawsuit you must complete a 60–90 day informal resolution process. This delays access to courts and, combined with the already-shortened one-year limitation period, could cause users to run out of time to bring a valid legal claim."
+    }
+  ],
+  "disclaimer": "Not legal advice"
+}

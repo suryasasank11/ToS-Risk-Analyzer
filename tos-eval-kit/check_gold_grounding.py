@@ -3,6 +3,7 @@
 import json, unicodedata, re, sys, pathlib
 
 BASE = pathlib.Path(__file__).resolve().parent
+CORPUS = (BASE / "corpus") if (BASE / "corpus").exists() else BASE
 
 def normalize(s: str) -> str:
     s = unicodedata.normalize("NFKC", s)
@@ -20,7 +21,7 @@ total = ok = 0
 misses = []
 for d in docs:
     src_name = d.get("source_file") or f"{d['doc_id']}.txt"
-    src_path = BASE / src_name
+    src_path = CORPUS / src_name
     if not src_path.exists():
         print(f"\n=== {d['doc_id']}: SKIPPED — {src_name} not found in this folder ===")
         continue

@@ -1,0 +1,108 @@
+{
+  "service_name": "LinkedIn",
+  "overall_risk": "medium",
+  "summary": "This document covers LinkedIn's B2B Service Terms for enterprise customers purchasing Talent (Recruiter, Job Postings), Sales Navigator, Learning, and Insights services. Key concerns include LinkedIn's unilateral right to update these terms at any time, strict seat-sharing prohibitions with self-help remedies, broad LinkedIn ownership of all Insights content, and several clauses that are deemed 'material breaches' triggering termination rights. Data use is largely restricted to aggregated Member profile data, and LinkedIn limits how customers can share or publish derived reports. Overall risk is medium — there are no consumer-facing arbitration or class-action waivers here, but enterprise customers face significant restrictions and LinkedIn reserves considerable unilateral discretion.",
+  "clauses": [
+    {
+      "type": "other",
+      "risk_level": "high",
+      "plain_english_summary": "LinkedIn can update these Service Terms at any time without being bound by the original agreement, meaning the rules governing your subscription can change mid-contract.",
+      "quote": "LinkedIn may update these Service Terms from time to time."
+    },
+    {
+      "type": "termination",
+      "risk_level": "high",
+      "plain_english_summary": "If LinkedIn finds employees sharing seat logins without authorization, LinkedIn can unilaterally provision (and bill for) additional seats to fix the breach — essentially charging the customer more without prior consent.",
+      "quote": "LinkedIn will have the right to provision any unused seats purchased by Customer to the Unauthorized Users to remedy Customer's breach"
+    },
+    {
+      "type": "content_license",
+      "risk_level": "medium",
+      "plain_english_summary": "LinkedIn keeps full ownership of all Insights Reports and LTI/LSI Data it generates; customers only receive a limited, non-transferable license to use them internally and cannot share them externally without LinkedIn's written approval each time.",
+      "quote": "LinkedIn retains ownership of all right, title, and interest to all content included in the Insights Reports (including any associated intellectual property rights)."
+    },
+    {
+      "type": "data_sharing",
+      "risk_level": "medium",
+      "plain_english_summary": "Job Postings and related information — including who paid for a post and targeting parameters — may be preserved and publicly displayed by LinkedIn even after your hiring campaign ends or the agreement terminates.",
+      "quote": "we may (but do not have to) preserve and display copies of your Postings and information about them, including after the conclusion of your hiring campaign or termination of this Agreement"
+    },
+    {
+      "type": "other",
+      "risk_level": "medium",
+      "plain_english_summary": "LinkedIn can at its sole discretion exclude or adjust Member profile data in Insights or LTI reports, and disclaims all liability for data quality, accuracy, completeness, or timeliness — so customers have no recourse if the data is wrong or incomplete.",
+      "quote": "LinkedIn disclaims all liability regarding the quality, accuracy, completeness, and timeliness of the LTI Data."
+    },
+    {
+      "type": "other",
+      "risk_level": "medium",
+      "plain_english_summary": "The LSI service is explicitly non-cancelable and non-refundable, so customers are locked in for the full contract term with no ability to exit or get money back.",
+      "quote": "The LSI Service is non-cancelable and non-refundable."
+    },
+    {
+      "type": "other",
+      "risk_level": "medium",
+      "plain_english_summary": "LinkedIn can unilaterally change its Jobs policies at any time without notice, and customers are bound by whatever the current policy says at any given moment.",
+      "quote": "Customer acknowledges and agrees that LinkedIn may update and change its policies at any time without notice."
+    },
+    {
+      "type": "termination",
+      "risk_level": "medium",
+      "plain_english_summary": "Violations of several key sections — including recruiter use restrictions, seat-sharing rules, job posting rules, and data restrictions — are each classified as 'material breaches,' giving LinkedIn grounds to terminate the entire agreement immediately.",
+      "quote": "Customer's breach of this Section will be deemed a material breach of the Agreement."
+    },
+    {
+      "type": "governing_law",
+      "risk_level": "low",
+      "plain_english_summary": "Use of LTI Services is restricted by change-of-control events (mergers, acquisitions, asset sales), meaning a customer that gets acquired may lose access to services or face higher pricing without renegotiation.",
+      "quote": "Customer (including any successor-in-interest) shall not provision LTI Services to accommodate personnel arising in connection with a Change of Control."
+    },
+    {
+      "type": "other",
+      "risk_level": "low",
+      "plain_english_summary": "Customers cannot use Recruiter products for anything unrelated to hiring — such as sales prospecting or lead generation — and doing so is a material breach.",
+      "quote": "Customer shall not use the Recruiter products for purposes unrelated to recruiting, including but not limited to sales prospecting, lead generation, or other non-hiring activities."
+    }
+  ],
+  "data_shared": [
+    "LinkedIn Member profile data (aggregated)",
+    "LinkedIn company page data",
+    "Job posting content including job descriptions, creatives, trademarks, images, URLs, and pixels",
+    "Posting impressions and targeting parameters",
+    "Candidate resume or application data (restricted from sharing with third parties)",
+    "Customer User contact information"
+  ],
+  "red_flags": [
+    {
+      "issue": "Unilateral terms updates mid-contract",
+      "severity": "high",
+      "justification": "LinkedIn reserves the right to update these Service Terms at any time. Enterprise customers who have signed multi-year ordering documents may find the rules governing their subscription change without meaningful ability to object or exit."
+    },
+    {
+      "issue": "Self-help seat provisioning remedy",
+      "severity": "high",
+      "justification": "If LinkedIn detects unauthorized seat sharing, it can unilaterally provision unused purchased seats to unauthorized users as a 'remedy' — effectively taking unilateral action that could affect the customer's account configuration and potentially trigger additional costs, without requiring a court order or customer consent."
+    },
+    {
+      "issue": "Policies changeable without notice (Jobs Services)",
+      "severity": "medium",
+      "justification": "LinkedIn can update its Jobs Policies at any time without prior notice, yet customers remain responsible for compliance. A customer could inadvertently breach policy due to a change they were never informed about."
+    },
+    {
+      "issue": "LinkedIn retains full IP ownership of Insights outputs",
+      "severity": "medium",
+      "justification": "Despite being generated for and delivered to the customer, all Insights Reports and LTI/LSI data outputs are owned by LinkedIn. Customers receive only a narrow non-transferable license and must get LinkedIn's written approval every time they want to share reports externally."
+    },
+    {
+      "issue": "LSI Service non-cancelable and non-refundable",
+      "severity": "medium",
+      "justification": "Customers who purchase LinkedIn Sales Insights are locked in for the full contract term with no cancellation or refund option, creating financial exposure if business needs change or the data proves unsatisfactory."
+    },
+    {
+      "issue": "No liability for data accuracy in Insights/LTI/LSI",
+      "severity": "medium",
+      "justification": "LinkedIn disclaims all liability for the quality, accuracy, completeness, and timeliness of the data it provides through its Insights and analytics services. Customers making business decisions based on this data have no recourse if it turns out to be wrong or outdated."
+    }
+  ],
+  "disclaimer": "Not legal advice"
+}

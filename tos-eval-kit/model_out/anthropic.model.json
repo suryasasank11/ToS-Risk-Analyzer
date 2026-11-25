@@ -1,0 +1,130 @@
+{
+  "service_name": "Anthropic (Claude.ai / Claude Pro)",
+  "overall_risk": "high",
+  "summary": "These are Anthropic's Terms of Service for Claude.ai and Claude Pro. Key points: Anthropic can use your conversations to train its AI models unless you opt out (and that opt-out has significant exceptions). Your maximum recovery against Anthropic for any harm is capped at $100 or six months of fees. You must broadly indemnify Anthropic even for alleged breaches. Subscriptions auto-renew and fees are non-refundable. Anthropic can terminate your account or change these Terms at any time with little or no notice. Anthropic can share your data with law enforcement at its own discretion.",
+  "clauses": [
+    {
+      "type": "data_collection",
+      "risk_level": "high",
+      "plain_english_summary": "Anthropic may use your conversations to train its AI models by default. You can opt out in settings, but the opt-out does not apply if you give feedback (e.g. thumbs up/down) or if your content is flagged for safety review.",
+      "quote": "We may use Materials to provide, maintain, and improve the Services and to develop other products and services, including training our models, unless you opt out of training through your account settings."
+    },
+    {
+      "type": "data_sharing",
+      "risk_level": "high",
+      "plain_english_summary": "Anthropic can proactively share your inputs, outputs, or actions with law enforcement entirely at its own discretion—not just when legally required to do so.",
+      "quote": "We reserve the right, at our sole discretion, to report information from or about you, including but not limited to Inputs, Outputs, or Actions to law enforcement."
+    },
+    {
+      "type": "data_collection",
+      "risk_level": "medium",
+      "plain_english_summary": "If you use a work email address, your employer's administrator may be able to see and control your account and all your conversations, potentially without additional notice from Anthropic.",
+      "quote": "the organization's administrator may be able to monitor and control the Account, including having access to Materials"
+    },
+    {
+      "type": "liability",
+      "risk_level": "high",
+      "plain_english_summary": "If Anthropic's service causes you harm, the most you can ever recover is $100 or six months of subscription fees—whichever is greater. All indirect, consequential, and punitive damages are entirely excluded.",
+      "quote": "IN NO EVENT WILL WE, OUR PROVIDERS, OR OUR OR THEIR RESPECTIVE AFFILIATES, INVESTORS, DIRECTORS, OFFICERS, EMPLOYEES, AGENTS, SUCCESSORS OR ASSIGNS (COLLECTIVELY, THE \"ANTHROPIC PARTIES\"), BE LIABLE FOR ANY DIRECT, INDIRECT, PUNITIVE, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR OTHER DAMAGES"
+    },
+    {
+      "type": "liability",
+      "risk_level": "high",
+      "plain_english_summary": "You must defend Anthropic and pay its legal costs if anyone claims you violated these Terms—even if the claim is only an allegation and turns out to be wrong.",
+      "quote": "YOU AGREE TO INDEMNIFY AND HOLD HARMLESS THE ANTHROPIC PARTIES FROM AND AGAINST ANY AND ALL LIABILITIES, CLAIMS, DAMAGES, EXPENSES (INCLUDING REASONABLE ATTORNEYS' FEES AND COSTS), AND OTHER LOSSES ARISING OUT OF OR RELATED TO YOUR BREACH OR ALLEGED BREACH OF THESE TERMS."
+    },
+    {
+      "type": "other",
+      "risk_level": "high",
+      "plain_english_summary": "Anthropic can change these Terms at any time for virtually any reason. Continuing to use the service after changes are posted means you've agreed to them, even if you didn't actively read or notice the update.",
+      "quote": "If you continue to access the Services after we post the updated Terms on Anthropic's website or otherwise give you notice of Terms changes, then you agree to the updated Terms."
+    },
+    {
+      "type": "termination",
+      "risk_level": "high",
+      "plain_english_summary": "Anthropic can suspend or terminate your account and subscription at any time, without notice, if it believes you've violated these Terms. If terminated for a violation, you get no refund on prepaid subscription fees.",
+      "quote": "We may suspend or terminate your access to the Services (including any Subscriptions) at any time without notice to you if we believe that you have breached these Terms"
+    },
+    {
+      "type": "termination",
+      "risk_level": "medium",
+      "plain_english_summary": "Even without any wrongdoing on your part, Anthropic can cancel your paid subscription at any time for any reason beyond a Terms violation.",
+      "quote": "if you have a Subscription, we may terminate the Subscription at any time for any other reason."
+    },
+    {
+      "type": "auto_renewal",
+      "risk_level": "medium",
+      "plain_english_summary": "Your paid subscription renews automatically and your payment method is charged each period. You must cancel at least 24 hours before the renewal date to avoid being charged again, and fees are non-refundable once charged.",
+      "quote": "we or the App Distributor will automatically charge your Payment Method on each agreed-upon periodic renewal date until you cancel."
+    },
+    {
+      "type": "content_license",
+      "risk_level": "medium",
+      "plain_english_summary": "If you give any feedback—including a simple thumbs up or down—Anthropic stores that full conversation and can use it however it wants, with no payment or obligation to you.",
+      "quote": "you agree that we may use the Feedback however we choose without any obligation or other payment to you."
+    },
+    {
+      "type": "governing_law",
+      "risk_level": "medium",
+      "plain_english_summary": "All disputes must be resolved in California courts under California law, and you waive rights under the laws of other jurisdictions. This makes legal action impractical for most users outside California.",
+      "quote": "You and Anthropic agree that any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+  ],
+  "data_shared": [
+    "Inputs (text, files, or other content you submit)",
+    "Outputs (AI-generated responses)",
+    "Actions taken by the AI on your behalf",
+    "Account information (name, email, billing details)",
+    "Feedback and rated conversation transcripts",
+    "Payment method and billing information",
+    "Information shared with law enforcement at Anthropic's sole discretion"
+  ],
+  "red_flags": [
+    {
+      "issue": "Model training on your conversations with incomplete opt-out",
+      "severity": "high",
+      "justification": "Anthropic uses your conversations to train its AI by default. Even if you opt out, training use is still permitted when you give any feedback (thumbs up/down stores the full conversation) or when your content is flagged for safety review. Most users won't realize their feedback reactivates training use."
+    },
+    {
+      "issue": "Law enforcement data disclosure at Anthropic's sole discretion",
+      "severity": "high",
+      "justification": "Anthropic explicitly reserves the right to share your inputs, outputs, and actions with law enforcement at its own discretion—not just when legally compelled. This goes beyond standard compliance language and means Anthropic can proactively report your conversations without a court order."
+    },
+    {
+      "issue": "Effectively no financial recourse for users — $100 damages cap",
+      "severity": "high",
+      "justification": "Anthropic excludes all direct, indirect, punitive, consequential, and exemplary damages, and separately caps total liability at $100 or six months of fees paid. In practice, users have virtually no meaningful legal remedy for harms caused by the service, however serious."
+    },
+    {
+      "issue": "Broad indemnity obligation triggered by mere allegations",
+      "severity": "high",
+      "justification": "Users must pay Anthropic's attorneys' fees and all related costs for any claim arising from an 'alleged' breach—meaning an unproven accusation is enough to trigger the financial obligation. This creates serious financial exposure for ordinary users."
+    },
+    {
+      "issue": "Unilateral right to change Terms at any time",
+      "severity": "high",
+      "justification": "Anthropic can revise the Terms at any time for virtually any reason. Continued use constitutes acceptance, so users who don't actively monitor for updates may unknowingly agree to materially worse conditions."
+    },
+    {
+      "issue": "Account termination at any time without notice or refund",
+      "severity": "high",
+      "justification": "Anthropic can terminate your account without notice based on a belief (not proof) of a Terms breach, and you forfeit all prepaid fees. Even without any breach, Anthropic can cancel your subscription at any time for any reason."
+    },
+    {
+      "issue": "Employer access to your account and all conversations via work email",
+      "severity": "medium",
+      "justification": "Signing up with a work email can give your employer's administrator full access to your account and all conversations. Anthropic may not give you separate notice if your employer has already informed you of monitoring."
+    },
+    {
+      "issue": "Auto-renewal with non-refundable fees",
+      "severity": "medium",
+      "justification": "Subscriptions renew automatically and payments are non-refundable. Missing the 24-hour cancellation window results in a full additional billing cycle with no recourse."
+    },
+    {
+      "issue": "Exclusive California jurisdiction waiving home-jurisdiction rights",
+      "severity": "medium",
+      "justification": "All disputes must be litigated in San Francisco, California, and you waive claims under the laws of other jurisdictions. This makes bringing any legal claim against Anthropic prohibitively expensive and impractical for most users, further limiting accountability."
+    }
+  ],
+  "disclaimer": "Not legal advice"
+}

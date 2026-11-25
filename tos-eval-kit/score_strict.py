@@ -19,6 +19,9 @@ import json, re, unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).parent
+CORPUS = (HERE/"corpus") if (HERE/"corpus").exists() else HERE
+MODELS = (HERE/"model_out") if (HERE/"model_out").exists() else HERE
+RESULTS = (HERE/"results") if (HERE/"results").exists() else HERE
 THRESHOLD = 0.5          # token-overlap needed to call two quotes the "same span"
 RISK = {"low": 0, "medium": 1, "high": 2}
 _TIDY = str.maketrans({"\u2018":"'","\u2019":"'","\u201c":'"',"\u201d":'"',"\u2013":"-","\u2014":"-"})
@@ -57,7 +60,7 @@ def load_model(path):
 
 def score_doc(entry, lines):
     doc = entry["doc_id"]
-    src_p, mdl_p = HERE/f"{doc}.txt", HERE/f"{doc}.model.json"
+    src_p, mdl_p = CORPUS/f"{doc}.txt", MODELS/f"{doc}.model.json"
     if not src_p.exists() or not mdl_p.exists():
         lines.append(f"## {doc}: SKIPPED (need {src_p.name}+{mdl_p.name})\n"); return None
     if mdl_p.stat().st_size == 0:
@@ -130,8 +133,8 @@ def main():
         lines.append(f"| avg | {avg('grounding'):.0%} | {avg('precision'):.0%} | "
                      f"{avg('recall'):.0%} | {avg('f1'):.0%} | {avg('risk'):.0%} |")
     out="\n".join(lines)
-    (HERE/"results_strict.md").write_text(out, encoding="utf-8")
-    print(out); print(f"\n[written: {HERE/'results_strict.md'}]")
+    (RESULTS/"results_strict.md").write_text(out, encoding="utf-8")
+    print(out); print(f"\n[written: {RESULTS/'results_strict.md'}]")
 
 if __name__ == "__main__":
     main()

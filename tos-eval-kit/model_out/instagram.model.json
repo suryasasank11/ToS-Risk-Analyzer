@@ -1,0 +1,104 @@
+{
+  "service_name": "Instagram (Meta Platforms, Inc.)",
+  "overall_risk": "high",
+  "summary": "Instagram's Terms of Use contain several high-risk provisions. Most notably, users must agree to binding individual arbitration and waive their right to participate in class-action lawsuits. Instagram grants itself a broad, worldwide, transferable, sublicensable license to use, modify, distribute, and create derivative works from your content. Your personal data and activity are used to target you with ads, and your information is shared across all Meta Company Products. Instagram can terminate your account at any time at its discretion, caps its liability at just $100, and can update these Terms unilaterally with only a notification requirement. Users have 30 days to opt out of arbitration after agreeing to these Terms.",
+  "clauses": [
+    {
+      "type": "arbitration",
+      "risk_level": "high",
+      "plain_english_summary": "You must resolve any legal dispute with Instagram through private arbitration rather than in court, and you give up the right to a jury trial. You can opt out within 30 days of agreeing to the Terms.",
+      "quote": "you and we agree that any cause of action, legal claim, or dispute between you and us arising out of or related to these Terms or Instagram (\"claim(s)\") must be resolved by arbitration on an individual basis"
+    },
+    {
+      "type": "class_action_waiver",
+      "risk_level": "high",
+      "plain_english_summary": "You cannot join or start a class-action lawsuit or class arbitration against Instagram, meaning you must pursue any grievance entirely on your own, no matter how many other users share the same problem.",
+      "quote": "Class actions and class arbitrations are not permitted; you and we may bring a claim only on your own behalf and cannot seek relief that would affect other Instagram users"
+    },
+    {
+      "type": "content_license",
+      "risk_level": "high",
+      "plain_english_summary": "By posting photos, videos, or other content, you give Instagram a broad, worldwide, royalty-free license to use, modify, copy, distribute, and create derivative works from your content, and they can sublicense it to others.",
+      "quote": "you hereby grant to us a non-exclusive, royalty-free, transferable, sub-licensable, worldwide license to host, use, distribute, modify, run, copy, publicly perform or display, translate, and create derivative works of your content"
+    },
+    {
+      "type": "data_sharing",
+      "risk_level": "high",
+      "plain_english_summary": "Instagram shares your information across all Meta Company Products and uses data from third-party partners to target you with ads.",
+      "quote": "Instagram is part of the Meta Companies, which share technology, systems, insights, and information-including the information we have about you"
+    },
+    {
+      "type": "data_collection",
+      "risk_level": "medium",
+      "plain_english_summary": "Instagram collects and uses your personal data — including your activity and interests — to show you targeted advertising on and off its platform.",
+      "quote": "We use your personal data, such as information about your activity and interests, to show you ads that are more relevant to you"
+    },
+    {
+      "type": "termination",
+      "risk_level": "medium",
+      "plain_english_summary": "Instagram can suspend or terminate your account immediately and without prior notice if it decides you create risk or violate any policy, giving you very little recourse.",
+      "quote": "We can refuse to provide or stop providing all or part of the Service to you (including terminating or disabling your access to the Meta Products and Meta Company Products) immediately to protect our community or services"
+    },
+    {
+      "type": "liability",
+      "risk_level": "medium",
+      "plain_english_summary": "Instagram's total financial liability to you is capped at $100 or what you paid in the last year, and you also agree to cover Instagram's legal costs if claims arise from your use of the service.",
+      "quote": "Our aggregate liability arising out of or relating to these Terms will not exceed the greater of $100 or the amount you have paid us in the past twelve months"
+    },
+    {
+      "type": "other",
+      "risk_level": "medium",
+      "plain_english_summary": "Instagram can update these Terms at any time; if you keep using the service after being notified, you are automatically bound by the new Terms whether or not you explicitly agreed.",
+      "quote": "if you continue to access or use the Service, you will be bound by the updated Terms"
+    },
+    {
+      "type": "governing_law",
+      "risk_level": "low",
+      "plain_english_summary": "Any disputes are governed by California state law and the Federal Arbitration Act, which may be inconvenient if you live in a different state or country.",
+      "quote": "The laws of the State of California, to the extent not preempted by or inconsistent with federal law, will govern these Terms and any claim, without regard to conflict of law provisions"
+    }
+  ],
+  "data_shared": [
+    "personal data",
+    "activity information",
+    "interests",
+    "username",
+    "profile picture",
+    "information about relationships and actions with accounts",
+    "ad interaction data",
+    "information shared across Meta Company Products"
+  ],
+  "red_flags": [
+    {
+      "issue": "Mandatory binding arbitration",
+      "severity": "high",
+      "justification": "You are required to resolve all disputes with Instagram through private arbitration rather than the court system. This means no jury, reduced discovery rights, and a process that statistically favors large companies. You expressly waive your right to a jury trial. You only have 30 days from agreeing to the Terms to opt out."
+    },
+    {
+      "issue": "Class-action waiver",
+      "severity": "high",
+      "justification": "You cannot join any class-action lawsuit or class arbitration against Instagram. This is especially harmful when many users suffer the same harm (e.g., a data breach or policy violation), because individual claims are rarely economical to pursue, effectively shielding Instagram from accountability."
+    },
+    {
+      "issue": "Broad perpetual content license",
+      "severity": "high",
+      "justification": "Instagram's license to your content — including the right to modify, sublicense, and create derivative works — is extremely broad. Although the license ends when content is deleted, the transferable and sublicensable nature means third parties may have received your content before deletion."
+    },
+    {
+      "issue": "Cross-platform data sharing with Meta Companies",
+      "severity": "high",
+      "justification": "Your data is shared freely across all Meta Company Products (such as Facebook and WhatsApp) and combined with third-party partner data for ad targeting. Users may not fully appreciate the scope of this data consolidation across a vast corporate ecosystem."
+    },
+    {
+      "issue": "$100 liability cap",
+      "severity": "medium",
+      "justification": "Even if Instagram causes you significant harm — such as a data breach or wrongful account termination — your ability to recover damages is capped at $100 or what you paid in the last 12 months. Combined with the arbitration clause, this severely limits your practical legal remedies."
+    },
+    {
+      "issue": "Unilateral Terms changes",
+      "severity": "medium",
+      "justification": "Instagram can modify these Terms at any time and continued use of the service constitutes acceptance. Users who do not regularly review Terms updates may unknowingly agree to materially worse conditions."
+    }
+  ],
+  "disclaimer": "Not legal advice"
+}

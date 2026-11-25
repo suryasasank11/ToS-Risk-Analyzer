@@ -1,0 +1,118 @@
+{
+  "service_name": "Rockstar Games",
+  "overall_risk": "high",
+  "summary": "Rockstar Games' Terms of Service is a high-risk document for US-based users. It contains mandatory binding arbitration, a full class-action and jury trial waiver, and a broad perpetual content license over user-generated content. Rockstar can modify, suspend, or terminate your account or any virtual items at any time with little recourse. Custom content you create using their tools is fully assigned to Rockstar. The agreement can be changed unilaterally at any time. Users outside Australia, Switzerland, the UK, and the EEA are subject to the most restrictive terms.",
+  "clauses": [
+    {
+      "type": "arbitration",
+      "risk_level": "high",
+      "plain_english_summary": "US users (and most non-EU/UK/AU/CH users) must resolve all disputes through binding individual arbitration rather than going to court. The arbitrator's decision is final and binding.",
+      "quote": "any Disputes between us shall be exclusively resolved by individual binding arbitration under this Arbitration Agreement"
+    },
+    {
+      "type": "class_action_waiver",
+      "risk_level": "high",
+      "plain_english_summary": "You give up the right to participate in any class action lawsuit or collective legal proceeding against Rockstar, and you also waive the right to a jury trial.",
+      "quote": "You and Rockstar each waive all rights to a trial by jury in any action or proceeding involving any Disputes in any forum."
+    },
+    {
+      "type": "content_license",
+      "risk_level": "high",
+      "plain_english_summary": "Any content you upload or create on the platform grants Rockstar a permanent, worldwide, royalty-free license to use, modify, and commercialize it forever without paying you anything.",
+      "quote": "you hereby grant us an irrevocable, worldwide, royalty-free, non-exclusive and sublicensable right to use, reproduce, edit, modify, adapt, create derivative works based on, publish, distribute, transmit, publicly display"
+    },
+    {
+      "type": "content_license",
+      "risk_level": "high",
+      "plain_english_summary": "Any creative content you make using Rockstar's in-game tools is automatically and fully assigned to Rockstar — you lose all intellectual property rights over it upon creation.",
+      "quote": "you hereby freely assign us, upon the creation of such Custom Content, all right, title, and interest in and to such Custom Content, including without limitation, all intellectual property rights throughout the world"
+    },
+    {
+      "type": "termination",
+      "risk_level": "high",
+      "plain_english_summary": "Rockstar can terminate your account at any time for any reason in their sole discretion, potentially causing you to lose all purchased games, virtual items, and progress.",
+      "quote": "we have the right to terminate this Agreement and your access to the Services, Virtual Items and your Account, or cease providing such Services, at any time for any reason in our sole discretion"
+    },
+    {
+      "type": "other",
+      "risk_level": "high",
+      "plain_english_summary": "Rockstar can delete, modify, or remove any virtual items you've purchased at any time without notice and with no obligation to compensate you.",
+      "quote": "We have the right to modify, delete, move, remove, or suspend any Virtual Items at any time with or without notice to you and with no liability of any kind to you."
+    },
+    {
+      "type": "other",
+      "risk_level": "medium",
+      "plain_english_summary": "Rockstar can change these terms at any time, and continuing to use the service after changes means you've accepted them, even if you weren't aware of the changes.",
+      "quote": "By actively accepting the modified Agreement, or by continuing to use the Services after the modified Agreement becomes effective, you agree to be bound by the modified terms"
+    },
+    {
+      "type": "auto_renewal",
+      "risk_level": "medium",
+      "plain_english_summary": "Subscriptions automatically renew and charge you unless you cancel before the billing period ends; benefits can also be altered or removed with 30 days' notice.",
+      "quote": "Your Subscription will automatically renew at the end of each billing period. The Digital Storefront will charge your payment method for the then-current Fee unless you cancel"
+    },
+    {
+      "type": "liability",
+      "risk_level": "medium",
+      "plain_english_summary": "If Rockstar causes you harm, your maximum recovery is capped at $500 or what you spent on the service in the last 24 months, whichever is greater — even if your actual losses are higher.",
+      "quote": "your exclusive remedy is limited to recovery of direct damages and the maximum liability is limited to the greater of USD $500 or the amount you have spent on the Services at issue"
+    },
+    {
+      "type": "governing_law",
+      "risk_level": "low",
+      "plain_english_summary": "For US and most non-EU/UK/AU/CH users, New York law governs the agreement and any disputes must be handled in New York courts (except those going to arbitration).",
+      "quote": "This Agreement is entered into in the State of New York and shall be governed by, and construed under, the laws of the State of New York"
+    }
+  ],
+  "data_shared": [
+    "email address",
+    "age information",
+    "country/region",
+    "username",
+    "password",
+    "personal data (as referenced in Privacy Policy)",
+    "device information",
+    "system information",
+    "software information",
+    "billing address",
+    "payment information"
+  ],
+  "red_flags": [
+    {
+      "issue": "Mandatory binding arbitration",
+      "severity": "high",
+      "justification": "US-based users (and most users outside EU/UK/AU/CH) are required to resolve all disputes through private arbitration rather than the court system. The arbitrator's decision is final and enforceable like a court order, and you only have 30 days from first accepting the ToS to opt out by physical mail — after that window closes, you permanently lose the right to sue in court."
+    },
+    {
+      "issue": "Class action and jury trial waiver",
+      "severity": "high",
+      "justification": "Users completely waive the right to participate in class action lawsuits and jury trials. This means that if Rockstar harms many users in a small but widespread way, individuals cannot band together to pursue collective legal action, leaving each user to bear the full cost of individual arbitration."
+    },
+    {
+      "issue": "Full IP assignment of custom content",
+      "severity": "high",
+      "justification": "Any content you create using Rockstar's in-game tools — including maps, characters, videos, and gameplay clips — is automatically and permanently assigned to Rockstar upon creation. You lose all intellectual property rights without any compensation."
+    },
+    {
+      "issue": "Broad perpetual UGC license",
+      "severity": "high",
+      "justification": "User-generated content (text, posts, images, videos) uploaded to the platform is licensed to Rockstar forever, worldwide, for free, including the right to commercialize it. You cannot revoke this license for the full duration of your copyright."
+    },
+    {
+      "issue": "Unilateral account and virtual item termination",
+      "severity": "high",
+      "justification": "Rockstar can terminate your account or delete your virtual items at any time for any reason with no liability. This means all purchased games, DLC, and in-game items can be lost without compensation or meaningful recourse."
+    },
+    {
+      "issue": "Unilateral modification of terms",
+      "severity": "medium",
+      "justification": "Rockstar reserves the right to change the ToS at any time. Continued use of the service constitutes acceptance, meaning users who don't actively monitor for changes may inadvertently agree to new, more restrictive terms."
+    },
+    {
+      "issue": "30-day opt-out window for arbitration requiring physical mail",
+      "severity": "medium",
+      "justification": "The only way to opt out of mandatory arbitration is to send a signed physical letter to a New York address within 30 days of first accepting the agreement. This is an unusually burdensome process that many users will miss or not know about."
+    }
+  ],
+  "disclaimer": "Not legal advice"
+}

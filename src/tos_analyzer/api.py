@@ -10,6 +10,7 @@ import logging
 
 import anthropic
 from fastapi import FastAPI, HTTPException, status
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field, ValidationError
 
 from .extract import analyze_document
@@ -26,6 +27,15 @@ app = FastAPI(
         "**Not legal advice.**"
     ),
 )
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 
 # Guardrails: reject junk before spending a model call on it.
 MIN_CHARS = 200

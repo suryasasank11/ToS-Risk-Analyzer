@@ -1,0 +1,109 @@
+{
+  "service_name": "Perplexity AI",
+  "overall_risk": "high",
+  "summary": "Perplexity AI's Terms of Service contain several high-risk clauses that significantly affect your legal rights. Most notably, you are required to resolve disputes through binding individual arbitration and waive your right to participate in class action lawsuits, though you can opt out within 30 days of first registering. The company claims a broad, irrevocable license to use, modify, and sublicense your content for as long as it is stored with them. Subscriptions auto-renew and are non-refundable. Perplexity can change pricing or terms at any time, and continued use counts as acceptance. Liability is capped at $100 or 6 months of fees paid, whichever is greater.",
+  "clauses": [
+    {
+      "type": "arbitration",
+      "risk_level": "high",
+      "plain_english_summary": "You must resolve virtually all disputes with Perplexity through binding arbitration rather than in court, giving up your right to a judge or jury trial. You can opt out within 30 days of first registering.",
+      "quote": "You and the Company agree that any Claim will be settled by final and binding arbitration, using the English language, administered by JAMS"
+    },
+    {
+      "type": "class_action_waiver",
+      "risk_level": "high",
+      "plain_english_summary": "You cannot join a class action lawsuit or class arbitration against Perplexity — any legal claim must be pursued individually, which makes it economically impractical to challenge small-scale harms.",
+      "quote": "YOU AND THE COMPANY AGREE TO WAIVE THE RIGHT TO PARTICIPATE AS A PLAINTIFF OR CLASS MEMBER IN ANY CLASS ACTION."
+    },
+    {
+      "type": "content_license",
+      "risk_level": "high",
+      "plain_english_summary": "By uploading any content, you grant Perplexity a royalty-free, worldwide, irrevocable license to use, modify, distribute, and sublicense your content for as long as it is stored with them, including sharing it with third-party partners.",
+      "quote": "you grant us a license to access, use, host, cache, store, reproduce, transmit, display, publish, distribute, and modify Your Content to operate, improve, promote and provide the Services"
+    },
+    {
+      "type": "other",
+      "risk_level": "high",
+      "plain_english_summary": "Perplexity can change its pricing or subscription plans at any time and entirely at its own discretion, with no requirement to notify you in advance.",
+      "quote": "We reserve the right to change our subscription plans or adjust pricing for the paid Services in any manner and at any time as we may determine in our sole and absolute discretion."
+    },
+    {
+      "type": "auto_renewal",
+      "risk_level": "medium",
+      "plain_english_summary": "Your paid subscription automatically renews and your payment method is charged at the start of each new period unless you cancel before the renewal date.",
+      "quote": "your subscription will automatically renew at the subscription period frequency referenced on your subscription page (or if not designated, then monthly) and at the then-current rates"
+    },
+    {
+      "type": "other",
+      "risk_level": "medium",
+      "plain_english_summary": "Subscriptions are non-refundable, even if you cancel partway through a billing period — you will not receive a pro-rated credit.",
+      "quote": "payments for any subscriptions to the Services are nonrefundable and there are no credits for partially used periods."
+    },
+    {
+      "type": "termination",
+      "risk_level": "medium",
+      "plain_english_summary": "Perplexity can suspend or delete your account at any time, for any reason or no reason at all, with or without notice.",
+      "quote": "the Company may suspend, disable, or delete your Account and/or the Services (or any part of the foregoing) with or without notice, for any or no reason."
+    },
+    {
+      "type": "other",
+      "risk_level": "medium",
+      "plain_english_summary": "By providing your phone number, you consent to being contacted by automated dialing systems, including for marketing purposes.",
+      "quote": "the Company may contact you via telephone or text messages (including by an automatic telephone dialing system) at any of the phone numbers provided by you or on your behalf in connection with your use of the Services, including for marketing purposes."
+    },
+    {
+      "type": "liability",
+      "risk_level": "low",
+      "plain_english_summary": "If Perplexity causes you harm, the most you can recover is $100 or the amount you paid in the last 6 months — whichever is greater. This is a very low cap on damages.",
+      "quote": "THE COMPANY ENTITIES' TOTAL LIABILITY TO YOU FOR ANY DAMAGES FINALLY AWARDED SHALL NOT EXCEED THE GREATER OF ONE HUNDRED DOLLARS ($100.00), OR THE AMOUNT YOU PAID THE COMPANY ENTITIES, IF ANY, IN THE PAST SIX (6) MONTHS"
+    },
+    {
+      "type": "governing_law",
+      "risk_level": "low",
+      "plain_english_summary": "These terms are governed by California law, and any non-arbitration disputes must be brought in courts located in San Francisco, California.",
+      "quote": "These Terms are governed by the laws of the State of California, without regard to conflict of laws rules"
+    }
+  ],
+  "data_shared": [
+    "name",
+    "email address",
+    "phone number",
+    "payment method information (credit/debit card, PayPal)",
+    "account credentials",
+    "user-submitted input and content",
+    "Apple or Google account information"
+  ],
+  "red_flags": [
+    {
+      "issue": "Mandatory binding arbitration",
+      "severity": "high",
+      "justification": "You waive your right to sue Perplexity in court or have a jury hear your case. All disputes must go through private JAMS arbitration. While an opt-out exists, it must be exercised within 30 days of registration — most users will miss this window."
+    },
+    {
+      "issue": "Class action waiver",
+      "severity": "high",
+      "justification": "You cannot join other users in a class action, which is typically the only practical legal remedy for widespread but individually small harms (e.g., billing errors, data misuse). This heavily favors the company."
+    },
+    {
+      "issue": "Broad irrevocable content license",
+      "severity": "high",
+      "justification": "Perplexity receives a royalty-free, worldwide, sublicensable, and irrevocable license to your content for as long as it is stored with them. They can use, modify, and pass on your inputs to third-party partners without additional consent or compensation."
+    },
+    {
+      "issue": "Unilateral pricing changes with no notice requirement",
+      "severity": "high",
+      "justification": "Perplexity can change subscription prices at any time and in any amount at its sole and absolute discretion. Combined with the auto-renewal clause, users could be charged higher prices without meaningful advance warning."
+    },
+    {
+      "issue": "Automated marketing calls and texts",
+      "severity": "medium",
+      "justification": "By providing your phone number, you consent to being contacted by automated telephone dialing systems for marketing purposes. This is a broad consent that many users may not realize they are granting."
+    },
+    {
+      "issue": "No refunds policy",
+      "severity": "medium",
+      "justification": "All subscription payments are non-refundable with no pro-rated credits for unused time, meaning canceling mid-cycle results in a complete loss of remaining paid access."
+    }
+  ],
+  "disclaimer": "Not legal advice"
+}

@@ -1,0 +1,124 @@
+{
+  "service_name": "PayPal, Inc. (PayPal Online Payment Services Agreement)",
+  "overall_risk": "high",
+  "summary": "This is a merchant-facing agreement between PayPal and businesses (not consumers) for accepting card and ACH payments. Key concerns include: PayPal can unilaterally amend terms at any time and continued use constitutes acceptance; PayPal can impose fee increases (up to 5%) and place holds on funds at its sole discretion; merchants grant PayPal broad authority to pull credit reports on an ongoing basis; merchants share transaction data with American Express and Card Companies for marketing and analytics; and PayPal can terminate services at its discretion. Merchants are required to indemnify PayPal broadly and bear significant liability for chargebacks, Nacha violations, and data breaches. Disputes are governed by California law with no arbitration clause present in this document (the PayPal User Agreement governs that). Overall risk is high for merchants due to fee flexibility, reserve powers, termination at discretion, and broad data-sharing obligations.",
+  "clauses": [
+    {
+      "type": "other",
+      "risk_level": "high",
+      "plain_english_summary": "PayPal can change the agreement at any time, and if you keep using the service after a change, you are legally bound by the new terms even if they reduce your rights.",
+      "quote": "By continuing to use our Online Payment Services after any changes to this Agreement, you agree to abide and be bound by those changes."
+    },
+    {
+      "type": "other",
+      "risk_level": "high",
+      "plain_english_summary": "PayPal can freeze or hold funds in your account whenever it decides, in its sole judgment, that there is a high risk associated with you or your business, and can change the hold terms at any time.",
+      "quote": "PayPal, in its sole discretion, may place a Reserve on funds held in your PayPal account when PayPal believes there may be a high level of risk associated with your Account."
+    },
+    {
+      "type": "other",
+      "risk_level": "high",
+      "plain_english_summary": "PayPal can add a surcharge of up to 5% above your current transaction rate if it decides your account has too many complaints or chargebacks — your only opt-out is to stop using the service.",
+      "quote": "you may be subject to up to a 5% fee increase above your then current Transaction Fee rate."
+    },
+    {
+      "type": "data_collection",
+      "risk_level": "high",
+      "plain_english_summary": "PayPal can pull your personal credit report not just when you sign up, but repeatedly on an ongoing basis for as long as you use the service.",
+      "quote": "you are authorizing PayPal to obtain your credit report on an ongoing basis for account review purposes."
+    },
+    {
+      "type": "data_sharing",
+      "risk_level": "high",
+      "plain_english_summary": "You authorize PayPal to share your merchant and transaction data with American Express for analytics, reports, and commercial marketing communications without further notice to you.",
+      "quote": "You authorize PayPal to submit transactions to and receive settlement from American Express and to disclose transaction and merchant information to American Express to perform analytics and create reports, and for any other lawful business purposes, including commercial marketing communications purposes"
+    },
+    {
+      "type": "termination",
+      "risk_level": "high",
+      "plain_english_summary": "PayPal can terminate your access to payment processing at its discretion for any reason — including at the request of a bank or card network — and you will not be refunded any prepaid monthly fees.",
+      "quote": "We decide, in our discretion, that you become ineligible for the Online Payment Services because there is a high level of risk associated with your PayPal account or for any other reason, or upon request by any Acquiring Bank or any of the Card Companies or any ODFI."
+    },
+    {
+      "type": "liability",
+      "risk_level": "high",
+      "plain_english_summary": "You must pay for any legal claims brought against PayPal arising from your use of the service, including chargebacks, fraud incidents, and Card Company fines — a very broad and potentially expensive obligation.",
+      "quote": "You agree to defend, indemnify and hold PayPal, its parent, officers, directors and employees harmless from any claim or demand (including attorneys' fees) made or incurred by any third-party due to or arising (i) out of your breach of this Agreement"
+    },
+    {
+      "type": "data_sharing",
+      "risk_level": "medium",
+      "plain_english_summary": "If you use the Account Updater Service, PayPal will send your customers' card data to third-party sources including card networks to verify and update card information.",
+      "quote": "the Account Updater Service allows PayPal to send the applicable Card Data of eligible Cards to one or more third party sources (including, but not limited to, the Card Companies)"
+    },
+    {
+      "type": "other",
+      "risk_level": "medium",
+      "plain_english_summary": "If PayPal suspects a security breach, it can require you to pay for a third-party security audit of your systems, and if you don't initiate it within 10 business days, PayPal will arrange the audit at your expense.",
+      "quote": "In the event that you fail to initiate an audit within ten (10) business days of PayPal's request, PayPal may conduct or obtain such an audit at your expense."
+    },
+    {
+      "type": "governing_law",
+      "risk_level": "low",
+      "plain_english_summary": "Any legal disputes must be filed in California or Nebraska courts, and California law governs the entire agreement.",
+      "quote": "This Agreement shall be governed in all respects by the laws of the State of California, without regard to conflict of law provisions."
+    },
+    {
+      "type": "liability",
+      "risk_level": "low",
+      "plain_english_summary": "PayPal provides the payment services 'as is' with no warranties and explicitly disclaims responsibility for fraudulent transactions it fails to catch.",
+      "quote": "PAYPAL MAKES NO WARRANTY THAT THE ONLINE PAYMENT SERVICES WILL BE CONTINUOUS OR ERROR-FREE."
+    }
+  ],
+  "data_shared": [
+    "personal credit report",
+    "card data (account number, expiration date, CVV2)",
+    "transaction data",
+    "merchant business information",
+    "customer bank account information",
+    "customer payment method information",
+    "customer contact information",
+    "customer shipping and billing address",
+    "customer email address",
+    "ACH authorization data",
+    "Fastlane customer profile data"
+  ],
+  "red_flags": [
+    {
+      "issue": "Unilateral agreement changes with continued-use acceptance",
+      "severity": "high",
+      "justification": "PayPal can modify any term of this agreement at any time. Continuing to use the service after a change constitutes legal acceptance of the new terms, giving merchants little practical ability to resist unfavorable modifications."
+    },
+    {
+      "issue": "Ongoing personal credit report pulls without defined limit",
+      "severity": "high",
+      "justification": "PayPal requires authorization to pull your personal credit report not just at signup but repeatedly 'on an ongoing basis for account review purposes.' There is no limit on frequency, which can affect your credit profile indefinitely."
+    },
+    {
+      "issue": "Unilateral fund holds and reserves at sole discretion",
+      "severity": "high",
+      "justification": "PayPal can freeze a portion or all of your account funds any time it unilaterally decides there is 'high risk.' The terms of the hold can also be changed unilaterally, giving merchants very limited recourse against freezes that could disrupt cash flow."
+    },
+    {
+      "issue": "Fee increases of up to 5% imposed unilaterally",
+      "severity": "high",
+      "justification": "PayPal can add surcharges of up to 5% above your current rate based on its own determination of risk factors such as chargebacks or complaints. The only way to avoid the fee increase is to stop using the service entirely."
+    },
+    {
+      "issue": "Broad data sharing with American Express for marketing",
+      "severity": "high",
+      "justification": "By accepting card payments, you automatically authorize PayPal to share your merchant and transaction data with American Express for 'any other lawful business purposes, including commercial marketing communications purposes.' You are also opted into receiving marketing from American Express and must actively call a phone number to opt out."
+    },
+    {
+      "issue": "Broad merchant indemnification of PayPal",
+      "severity": "high",
+      "justification": "Merchants must cover PayPal's legal costs and any third-party damages arising from use of the service — including chargebacks, Card Company fines, and fraud incidents. This exposure is open-ended and could be very large."
+    },
+    {
+      "issue": "PayPal can terminate service at its discretion without fee refund",
+      "severity": "high",
+      "justification": "PayPal can end your access to payment processing for any reason it deems sufficient, including at the request of Acquiring Banks or Card Companies. No prepaid monthly fees are refunded, and you must immediately stop accepting transactions."
+    }
+  ],
+  "disclaimer": "Not legal advice"
+}

@@ -1,0 +1,67 @@
+{
+  "service_name": "DuckDuckGo",
+  "overall_risk": "medium",
+  "summary": "DuckDuckGo's Terms of Service are relatively user-friendly and notably do not track users. Key points: feedback you provide grants DuckDuckGo a perpetual, royalty-free license to use it; disputes must be handled in New York courts under New York law; liability for damages is heavily disclaimed and capped at $100 or what you paid in the last 12 months; and continuing to use the service after changes to the Terms counts as acceptance. There is no mandatory arbitration or class-action waiver, which is a positive sign. Overall risk is moderate, driven mainly by the broad liability disclaimers and the feedback license.",
+  "clauses": [
+    {
+      "type": "content_license",
+      "risk_level": "medium",
+      "plain_english_summary": "If you send DuckDuckGo feedback, they get a permanent, free license to use it however they like to improve their services, with no compensation to you.",
+      "quote": "you grant us a forever license to use your input to improve our Services without any payment or credit to you"
+    },
+    {
+      "type": "liability",
+      "risk_level": "medium",
+      "plain_english_summary": "DuckDuckGo disclaims all warranties and says you use the service entirely at your own risk, with no guarantees about accuracy, security, or uptime.",
+      "quote": "You expressly agree that the use of our Services is at your sole risk. Our Services are provided on an \"as is\" and \"as available,\" \"with all faults\" basis"
+    },
+    {
+      "type": "liability",
+      "risk_level": "medium",
+      "plain_english_summary": "Even if DuckDuckGo causes you harm, the most they will ever pay you is $100 (or what you paid them in the last year), regardless of how serious the damage is.",
+      "quote": "WILL AT ALL TIMES BE LIMITED TO THE AMOUNT PAID BY YOU FOR USE OF THE RELEVANT SERVICES DURING THE PRIOR 12 MONTHS OR ONE HUNDRED DOLLARS ($100)"
+    },
+    {
+      "type": "governing_law",
+      "risk_level": "low",
+      "plain_english_summary": "Any legal dispute must be filed in New York courts, which could be inconvenient and costly if you live elsewhere.",
+      "quote": "Any claim associated with our Services or arising out of these Terms must be filed in the state or federal courts in New York, New York, USA"
+    },
+    {
+      "type": "termination",
+      "risk_level": "medium",
+      "plain_english_summary": "DuckDuckGo can suspend or cut off your access to their services at any time if they decide you've violated their terms.",
+      "quote": "We may suspend or terminate your access to our Services at any time if you violate these Terms"
+    },
+    {
+      "type": "other",
+      "risk_level": "low",
+      "plain_english_summary": "If DuckDuckGo updates the Terms, they'll post the changes online, but simply continuing to use the service counts as your agreement to the new terms — no explicit opt-in required.",
+      "quote": "Continuing to access or use our Services after any changes constitutes your consent and agreement to any new terms"
+    }
+  ],
+  "data_shared": [],
+  "red_flags": [
+    {
+      "issue": "Perpetual feedback license with no compensation",
+      "severity": "medium",
+      "justification": "Any feedback you submit — surveys, emails, suggestions — becomes DuckDuckGo's to use forever, royalty-free, with no credit or payment to you. This is broad and irrevocable."
+    },
+    {
+      "issue": "Liability cap of $100",
+      "severity": "medium",
+      "justification": "No matter what harm results from using DuckDuckGo's services, your maximum recovery is capped at $100 or your prior 12 months of payments. This effectively shields the company from meaningful financial accountability."
+    },
+    {
+      "issue": "Implied consent to terms changes",
+      "severity": "medium",
+      "justification": "Continued use of the service after posted changes is treated as full legal agreement to the new terms. Users who don't actively monitor the terms page may unknowingly accept unfavorable changes."
+    },
+    {
+      "issue": "New York mandatory jurisdiction",
+      "severity": "low",
+      "justification": "All disputes must be litigated in New York courts, which could make it impractical for users outside New York to pursue legal claims against DuckDuckGo."
+    }
+  ],
+  "disclaimer": "Not legal advice"
+}
