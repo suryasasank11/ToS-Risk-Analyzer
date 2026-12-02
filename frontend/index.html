@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service — Risk Analysis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;0,6..72,800;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f6f2ea; --paper-2:#efe9dc; --panel:#f1ece0;
+    --ink:#14120d; --ink-2:#4a4636; --faint:#8a836d; --hair:#ddd4c0;
+    --high:#bf2c1a; --high-bg:#f3ddd6; --high-line:#d17a68;
+    --med:#a86a12;  --med-bg:#f1e4c6;  --med-line:#cda958;
+    --low:#3d6b45;  --low-bg:#e2e9d6;  --low-line:#8aa473;
+    --sel:#ffe08a; --line:#14120d;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{background:var(--paper); color:var(--ink);
+    font-family:"Newsreader",Georgia,"Times New Roman",serif; font-size:19px; line-height:1.6;
+    -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility}
+  ::selection{background:var(--sel)}
+  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+
+  /* ---------------- masthead ---------------- */
+  header{padding:34px 56px 24px; border-bottom:3px solid var(--ink);
+    display:flex; align-items:flex-end; justify-content:space-between; gap:32px; flex-wrap:wrap}
+  header .brand .kicker{font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.24em;
+    text-transform:uppercase; color:var(--high); margin-bottom:10px}
+  header h1{margin:0; font-weight:800; font-size:48px; letter-spacing:-.03em; line-height:.95}
+  header h1 em{font-style:italic; font-weight:500; color:var(--ink-2)}
+  header .right{display:flex; flex-direction:column; align-items:flex-end; gap:10px}
+  header .api{font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--faint);
+    display:flex; align-items:center; gap:8px}
+  header .api input{font:inherit; color:var(--ink); background:transparent; border:none;
+    border-bottom:1px solid var(--hair); width:210px; padding:3px 0}
+  header .api input:focus{outline:none; border-bottom-color:var(--ink)}
+  header .reset{font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.06em;
+    color:var(--high); cursor:pointer; border-bottom:1px solid var(--high-line); padding-bottom:1px}
+
+  main{display:grid; grid-template-columns:1fr 480px; min-height:calc(100vh - 96px)}
+  @media(max-width:960px){main{grid-template-columns:1fr}}
+
+  /* ---------------- left: document ---------------- */
+  .doc-pane{padding:56px 64px 160px 76px; position:relative; border-right:3px solid var(--ink)}
+  .doc-pane::before{content:""; position:absolute; top:0; bottom:0; left:52px; width:2px; background:var(--high); opacity:.5}
+  textarea#input{width:100%; max-width:720px; min-height:56vh; resize:vertical; background:transparent;
+    border:none; font:inherit; color:var(--ink); line-height:1.75; font-size:19px}
+  textarea#input:focus{outline:none}
+  textarea#input::placeholder{color:var(--faint); font-style:italic}
+  .left-controls{margin-top:28px; display:flex; align-items:center; gap:24px; max-width:720px}
+  button#run{font-family:"IBM Plex Mono",monospace; font-size:13px; letter-spacing:.18em; text-transform:uppercase;
+    background:var(--ink); color:var(--paper); border:none; padding:17px 40px; cursor:pointer; font-weight:500}
+  button#run:hover{background:var(--high)}
+  button#run:disabled{opacity:.45; cursor:wait}
+  .sample-link{font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--high);
+    letter-spacing:.05em; cursor:pointer; border-bottom:1px solid var(--high-line); padding-bottom:1px}
+  .count{font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--faint); margin-left:auto}
+
+  #document{white-space:pre-wrap; line-height:1.85; font-size:18px; max-width:720px}
+  #document mark{background:var(--med-bg); color:inherit; padding:2px 1px; cursor:pointer;
+    border-bottom:2px solid var(--med-line); transition:background .18s, box-shadow .18s}
+  #document mark.q-low{background:var(--low-bg); border-color:var(--low-line)}
+  #document mark.q-high{background:var(--high-bg); border-color:var(--high-line)}
+  #document mark sup{font-family:"IBM Plex Mono",monospace; font-size:.55em; font-weight:600;
+    vertical-align:super; padding-left:2px; color:var(--ink-2)}
+  #document mark:hover{background:var(--sel)}
+  #document mark.active{background:var(--sel); box-shadow:0 0 0 2px var(--sel), 0 0 0 4px var(--ink)}
+
+  /* ---------------- right: findings ---------------- */
+  .margin-pane{background:var(--panel); padding-bottom:160px}
+  .hint{font-style:italic; color:var(--ink-2); padding:40px 40px; font-size:19px; line-height:1.5; max-width:34ch}
+
+  .verdict{padding:44px 40px 36px; border-bottom:3px solid var(--ink)}
+  .verdict .label{font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.24em;
+    text-transform:uppercase; color:var(--faint)}
+  .verdict .level{font-size:76px; font-weight:800; letter-spacing:-.04em; line-height:.9; margin:10px 0 18px; text-transform:uppercase}
+  .verdict .level.low{color:var(--low)} .verdict .level.medium{color:var(--med)} .verdict .level.high{color:var(--high)}
+  .verdict .summary{font-size:22px; line-height:1.4; color:var(--ink)}
+  .verdict .data{margin-top:22px; display:flex; flex-wrap:wrap; gap:8px}
+  .verdict .data .tag{font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.04em;
+    border:1px solid var(--ink-2); color:var(--ink-2); padding:4px 9px}
+
+  .section-head{font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.24em;
+    text-transform:uppercase; color:var(--faint); padding:34px 40px 4px;
+    display:flex; justify-content:space-between; align-items:baseline}
+  .section-head .nav{font-size:11px; letter-spacing:.06em; color:var(--high); cursor:pointer; text-transform:none}
+
+  .flag{padding:20px 40px; border-bottom:1px solid var(--hair); display:flex; gap:16px}
+  .flag .sev{font-family:"IBM Plex Mono",monospace; font-size:9.5px; letter-spacing:.1em; text-transform:uppercase;
+    padding:4px 7px; height:fit-content; white-space:nowrap; font-weight:600}
+  .sev.low{background:var(--low-bg); color:var(--low)} .sev.medium{background:var(--med-bg); color:var(--med)}
+  .sev.high{background:var(--high-bg); color:var(--high)}
+  .flag .issue{font-weight:700; font-size:20px; line-height:1.25} .flag .just{font-size:16px; color:var(--ink-2); margin-top:5px; line-height:1.4}
+
+  .note{padding:24px 40px; border-bottom:1px solid var(--hair); cursor:pointer; transition:background .14s}
+  .note:hover{background:#e9e0cd}
+  .note.active{background:#ece1c6}
+  .note .top{display:flex; align-items:baseline; gap:14px}
+  .note .num{font-family:"IBM Plex Mono",monospace; font-size:17px; font-weight:600; color:var(--high); min-width:30px}
+  .note .type{font-family:"IBM Plex Mono",monospace; font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--faint)}
+  .note .dot{width:11px; height:11px; border-radius:50%; margin-left:auto}
+  .dot.low{background:var(--low)} .dot.medium{background:var(--med)} .dot.high{background:var(--high)}
+  .note .plain{font-size:19px; line-height:1.45; margin:9px 0 0 44px}
+  .note .quote{font-style:italic; font-size:16px; color:var(--ink-2); margin:12px 0 0 44px;
+    padding-left:14px; border-left:3px solid var(--hair)}
+  .note .example{max-height:0; overflow:hidden; margin-left:44px; opacity:0;
+    transition:max-height .32s ease, margin-top .32s ease, opacity .28s}
+  .note.active .example{max-height:260px; margin-top:16px; opacity:1}
+  .note .example .exlabel{font-family:"IBM Plex Mono",monospace; font-size:10px; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--high); margin-bottom:6px}
+  .note .example .extext{font-size:17px; line-height:1.5; background:var(--paper);
+    border-left:4px solid var(--high); padding:13px 16px}
+
+  .status{font-family:"IBM Plex Mono",monospace; font-size:13px; padding:20px 40px}
+  .status.err{color:var(--high)}
+  footer{grid-column:1/-1; border-top:3px solid var(--ink); padding:18px 56px; font-size:13px; color:var(--ink-2); font-style:italic}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="kicker">Reads the fine print · flags the traps</div>
+    <h1>Terms&nbsp;of&nbsp;Service <em>— risk analysis</em></h1>
+  </div>
+  <div class="right">
+    <span class="reset" id="reset" hidden>↺ New analysis</span>
+    <div class="api">endpoint <input id="api" value="http://127.0.0.1:8000" spellcheck="false"></div>
+  </div>
+</header>
+
+<main>
+  <section class="doc-pane">
+    <textarea id="input" placeholder="Paste a Terms of Service or privacy policy here…"></textarea>
+    <div class="left-controls" id="leftControls">
+      <button id="run">Analyze document</button>
+      <span class="sample-link" id="sample">load sample</span>
+      <span class="count" id="count"></span>
+    </div>
+    <div id="document" hidden></div>
+  </section>
+
+  <aside class="margin-pane">
+    <div class="hint" id="hint">Paste a document and press Analyze. The findings appear here — click any
+      one to jump to that clause in the text and see what it actually means for you.</div>
+    <div id="report" hidden></div>
+    <div class="status" id="status" hidden></div>
+  </aside>
+
+  <footer id="disclaimer">Not legal advice. Only the text you submit is sent to the model; nothing else leaves your machine.</footer>
+</main>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const input=$('#input'), docEl=$('#document'), report=$('#report'), hint=$('#hint'),
+      status=$('#status'), runBtn=$('#run'), reset=$('#reset'), leftControls=$('#leftControls');
+let clauses=[], activeN=null, timer=null, t0=0;
+function startTimer(){t0=Date.now(); timer=setInterval(()=>{const s=((Date.now()-t0)/1000).toFixed(1);
+  show(`Analyzing… ${s}s  ·  reading, grounding, verifying quotes`);},100);}
+function stopTimer(){if(timer){clearInterval(timer); timer=null;}}
+
+const SAMPLE=`SNAPVAULT PHOTO STORAGE — TERMS OF SERVICE
+
+2. YOUR PHOTOS, YOUR MEMORIES
+Your photos belong to you — always. That said, by uploading content to SnapVault, you grant us a worldwide, perpetual, irrevocable, royalty-free license to use, reproduce, modify, publish, and distribute that content in any media, including for promotional and commercial purposes, without further notice or compensation to you.
+
+3. INFORMATION WE COLLECT
+We collect your email address, your device identifiers, your approximate location derived from photo metadata, and your usage patterns. We share this information with our advertising partners and analytics providers.
+
+4. KEEPING THINGS SIMPLE
+Your subscription renews automatically each year at the then-current price unless you cancel at least 30 days before the renewal date.
+
+5. IF SOMETHING GOES WRONG
+If a dispute arises, you and SnapVault agree to resolve any claim through final and binding individual arbitration administered in Delaware, and you waive your right to participate in any class action.
+
+8. GOVERNING LAW
+These terms are governed by the laws of the State of Delaware.`;
+
+const EXAMPLES={
+  data_collection:"Open the app once to check something and it can still log your location, device, and habits in the background — and keep that on file.",
+  data_sharing:"Your email and activity get handed to ad networks and analytics firms — which is why you start seeing oddly specific ads on completely different sites.",
+  liability:"If they lose your files or leak your data, the most you could typically recover is a refund of what you paid — sometimes just a few dollars.",
+  arbitration:"If they overcharge or wrong you, you usually can't take them to court — you're funneled into private arbitration, often on their terms and at your own cost.",
+  class_action_waiver:"If they harm a million users the same way, each person has to fight alone. No group lawsuit — often the only kind worth a lawyer's time.",
+  auto_renewal:"A yearly plan quietly re-bills you unless you cancel well in advance. Miss the window by a day and you're charged for another full term.",
+  content_license:"A photo you upload can appear in the company's ads, or be licensed to its partners, anywhere in the world, indefinitely — without asking you or paying you.",
+  termination:"They can suspend or delete your account at their discretion, and you may lose access to everything you stored there with little warning.",
+  governing_law:"Any dispute is decided under the laws of their home turf — so you'd be fighting on their legal home ground, not yours.",
+  other:"This term can shape your rights in ways worth reading closely before you agree — don't skim past it."
+};
+
+$('#sample').onclick=()=>{input.value=SAMPLE; count();};
+input.addEventListener('input', count);
+function count(){const n=input.value.trim().length; $('#count').textContent=n?`${n.toLocaleString()} chars`:'';}
+
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+function quoteRegex(q){let p=q.trim().replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/\s+/g,'\\s+')
+  .replace(/['’‘]/g,"['’‘]").replace(/["“”]/g,'["“”]').replace(/[-–—]/g,'[-–—]');
+  try{return new RegExp(p,'i');}catch{return null;}}
+
+function renderDocument(text){
+  const spans=[];
+  clauses.forEach((c,i)=>{const re=quoteRegex(c.quote); if(!re) return; const m=re.exec(text); if(!m) return;
+    spans.push({start:m.index,end:m.index+m[0].length,n:i+1,risk:c.risk_level});});
+  spans.sort((a,b)=>a.start-b.start);
+  const kept=[]; let cur=-1; for(const s of spans){if(s.start>=cur){kept.push(s); cur=s.end;}}
+  let out='',pos=0;
+  for(const s of kept){out+=esc(text.slice(pos,s.start));
+    out+=`<mark class="q-${s.risk}" id="q${s.n}" data-n="${s.n}">`+esc(text.slice(s.start,s.end))+`<sup>${s.n}</sup></mark>`; pos=s.end;}
+  out+=esc(text.slice(pos)); docEl.innerHTML=out;
+  $$('#document mark').forEach(m=>m.onclick=()=>select(+m.dataset.n));
+}
+function select(n){
+  activeN=n;
+  $$('#document mark').forEach(m=>m.classList.toggle('active',+m.dataset.n===n));
+  $$('.note').forEach(el=>el.classList.toggle('active',+el.dataset.n===n));
+  const q=$(`#q${n}`); if(q) q.scrollIntoView({behavior:'smooth',block:'center'});
+  const note=$(`#note${n}`); if(note) note.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function renderReport(r){
+  clauses=r.clauses||[];
+  const flags=(r.red_flags||[]).map(f=>`<div class="flag"><span class="sev ${f.severity}">${f.severity}</span>
+    <div><div class="issue">${esc(f.issue)}</div><div class="just">${esc(f.justification)}</div></div></div>`).join('');
+  const notes=clauses.map((c,i)=>{const n=i+1, ex=EXAMPLES[c.type]||EXAMPLES.other;
+    return `<div class="note" id="note${n}" data-n="${n}"><div class="top"><span class="num">[${n}]</span>
+      <span class="type">${c.type.replace(/_/g,' ')}</span><span class="dot ${c.risk_level}"></span></div>
+      <div class="plain">${esc(c.plain_english_summary)}</div>
+      <div class="quote">“${esc(c.quote)}”</div>
+      <div class="example"><div class="exlabel">What this means for you</div><div class="extext">${esc(ex)}</div></div></div>`;}).join('');
+  const data=(r.data_shared||[]).map(d=>`<span class="tag">${esc(d)}</span>`).join('');
+  report.innerHTML=`<div class="verdict"><div class="label">Overall risk</div>
+    <div class="level ${r.overall_risk}">${r.overall_risk}</div><div class="summary">${esc(r.summary)}</div>
+    ${data?`<div class="data">${data}</div>`:''}</div>
+    ${flags?`<div class="section-head">Red flags</div>${flags}`:''}
+    ${notes?`<div class="section-head">Clauses · ${clauses.length}<span class="nav" id="firstJump">jump to first ↓</span></div>${notes}`:''}`;
+  report.hidden=false; hint.hidden=true;
+  $$('.note').forEach(el=>el.onclick=()=>select(+el.dataset.n));
+  const fj=$('#firstJump'); if(fj) fj.onclick=()=>select(1);
+}
+function resetView(){
+  docEl.hidden=true; docEl.innerHTML=''; report.hidden=true; report.innerHTML='';
+  input.hidden=false; leftControls.style.display='flex'; hint.hidden=false;
+  reset.hidden=true; status.hidden=true; activeN=null; clauses=[];
+  input.focus();
+}
+reset.onclick=resetView;
+
+runBtn.onclick=async()=>{
+  const text=input.value.trim();
+  if(text.length<200){show('Paste at least a couple of paragraphs (200+ characters).','err'); return;}
+  runBtn.disabled=true; startTimer();
+  try{
+    const res=await fetch($('#api').value.replace(/\/$/,'')+'/analyze',{method:'POST',
+      headers:{'Content-Type':'application/json'}, body:JSON.stringify({text, max_retries:1})});
+    if(!res.ok){const e=await res.json().catch(()=>({}));
+      show(`${res.status} — ${typeof e.detail==='string'?e.detail:'request failed'}`,'err'); runBtn.disabled=false; return;}
+    const r=await res.json();
+    input.hidden=true; leftControls.style.display='none'; docEl.hidden=false; reset.hidden=false;
+    renderDocument(text); renderReport(r);
+    $('#disclaimer').textContent=r.disclaimer+'. Only the submitted text was sent to the model.';
+    status.hidden=true;
+  }catch{ show('Could not reach the API. Is uvicorn running, and is CORS allowed?','err'); }
+  finally{ runBtn.disabled=false; stopTimer(); }
+};
+function show(m,c){status.textContent=m; status.className='status'+(c?' '+c:''); status.hidden=false;}
+document.addEventListener('keydown',e=>{ if(!clauses.length||input.offsetParent!==null&&document.activeElement===input) return;
+  if(e.key==='ArrowDown'||e.key==='j'){e.preventDefault(); select(Math.min((activeN||0)+1,clauses.length));}
+  if(e.key==='ArrowUp'||e.key==='k'){e.preventDefault(); select(Math.max((activeN||2)-1,1));}});
+</script>
+</body>
+</html>
